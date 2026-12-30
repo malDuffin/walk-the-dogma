@@ -16,5 +16,4 @@ artifacts
 *.log
 .DS_Store
 .grok
-AGENTS.md
 vendor
