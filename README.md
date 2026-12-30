@@ -2,6 +2,8 @@
 
 A 3D interactive journey through the central dogma of molecular biology.
 
+First prototype video (19 August 2026): [watch on X](https://x.com/FaceForGames/status/2089996639343628431)
+
 Copy DNA into RNA, splice out junk, build a protein, latch cargo onto kinesin, and walk it to the plus end, then send dynein home. Pathology modes show how the same machinery fails (Huntington CAG expansion, splice-site errors, motor stall, nonsense stops, SMA, CFTR).
 
 The in-app title is **Central Dogma**. This prototype is not listed on FaceForGames.com.
